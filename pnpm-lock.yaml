@@ -35,6 +35,9 @@ importers:
       '@eslint/js':
         specifier: 9.10.0
         version: 9.10.0
+      '@tim-smart/openapi-gen':
+        specifier: ^0.4.13
+        version: 0.4.13
       '@types/node':
         specifier: ^22.5.2
         version: 22.17.2
@@ -786,6 +789,10 @@ packages:
 
   '@standard-schema/spec@1.0.0':
     resolution: {integrity: sha512-m2bOd0f2RT9k8QJx1JN85cZYyH1RqFBdlwtkSlf4tBDYLCiiZnv1fIIwacK6cqwXavOydf0NPToMQgpKq+dVlA==}
+
+  '@tim-smart/openapi-gen@0.4.13':
+    resolution: {integrity: sha512-yn/4Tp6Or5JA2/VNPLKtm9ib17PZxmJGyEq+vtcmAch5qG2PAJLvuzuoAwYRBMN9GR8Cb/W5qO6eIHg0AdYL0Q==}
+    hasBin: true
 
   '@tybys/wasm-util@0.10.0':
     resolution: {integrity: sha512-VyyPYFlOMNylG45GoAe0xDoLwWuowvf92F9kySqzYh8vmYm7D2u4iUJKa1tOUpS70Ku13ASrOkS4ScXFsTaCNQ==}
@@ -3356,6 +3363,10 @@ snapshots:
   '@sinclair/typebox@0.27.8': {}
 
   '@standard-schema/spec@1.0.0': {}
+
+  '@tim-smart/openapi-gen@0.4.13':
+    dependencies:
+      yaml: 2.8.1
 
   '@tybys/wasm-util@0.10.0':
     dependencies:
